@@ -11,6 +11,7 @@
 infra/
 node_modules/
 test/
+docs/*.pptx
 .gitignore
 .webappignore
 azure.yaml

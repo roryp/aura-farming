@@ -8,6 +8,9 @@ like the Pacu Jalur boat kid: calm face, chin up, sunglasses, slow and smooth mo
 `azd up` creates everything it needs: its own Microsoft-Decision-1.1 deployment, an App Service to host the game, and a
 managed identity that connects the two. There are no keys to manage.
 
+[PowerPoint: the game, the technology and the decision model](docs/Aura-Farming.pptx). Speaker notes walk through a
++940-aura check from camera capture to payout.
+
 ## Features
 
 The screenshots show the real app UI with an illustrated demo camera and example verdicts, not real webcam frames or
